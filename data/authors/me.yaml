@@ -1,0 +1,57 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+avatar: me.jpg
+image: me.jpg
+name:
+  display: Taisei Ando
+  given: Taisei
+  family: Ando
+  alternate: "安藤 大生"
+  pronunciation: ""
+  pronouns: he/him
+status:
+  icon: ""
+role: Ph.D. Student in Robotics
+bio: |
+  I am a Ph.D. student at the University of Tokyo, conducting research in robotics. My research interests include camera-based localization, visual odometry, and SLAM, with a particular focus on robust localization methods using 360-degree cameras and deep learning. I aim to develop visual perception technologies that enable robots to reliably understand their surroundings and navigate autonomously in real-world environments.
+
+affiliations:
+  - name: The University of Tokyo
+    url: https://www.u-tokyo.ac.jp/en/
+
+links:
+  - icon: hero/envelope
+    url: mailto:ando@robot.t.u-tokyo.ac.jp
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=F40bkuIAAAAJ&hl=en
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/taisei-ando/
+
+interests:
+  - Robotics
+  - Localization
+  - Computer Vision
+  - Machine Learning
+
+education:
+  - degree: Ph.D. Student
+    institution: The University of Tokyo
+    start: 2026-04-01
+    summary: |
+      Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences.
+      Advisor: Prof. Atsushi Yamashita.
+  - degree: M.S.
+    institution: The University of Tokyo
+    start: 2024-04-01
+    end: 2026-03-31
+    summary: |
+      Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences.
+      Advisor: Prof. Atsushi Yamashita.
+  - degree: B.E.
+    institution: The University of Tokyo
+    start: 2020-04-01
+    end: 2024-03-31
+    summary: |
+      Department of Precision Engineering, Faculty of Engineering.
+      Advisor: Associate Prof. Qi An.

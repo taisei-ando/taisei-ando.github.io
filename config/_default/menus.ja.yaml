@@ -1,0 +1,10 @@
+main:
+  - name: About
+    url: /ja/
+    weight: 10
+  - name: Publication
+    url: /ja/publications/
+    weight: 20
+  - name: CV
+    url: /ja/cv/
+    weight: 30

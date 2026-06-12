@@ -1,0 +1,57 @@
+schema: hugoblox/author/v1
+slug: me-ja
+is_owner: true
+avatar: me.jpg
+image: me.jpg
+name:
+  display: 安藤 大生
+  given: 大生
+  family: 安藤
+  alternate: "Taisei Ando"
+  pronunciation: ""
+  pronouns: he/him
+status:
+  icon: ""
+role: 博士課程学生
+bio: |
+  東京大学大学院の博士課程でロボティクスを研究しています。特に、カメラ画像を用いた自己位置推定や視覚オドメトリ、SLAMに関心があり、360度カメラや深層学習を活用した頑健な自己位置推定手法の研究に取り組んでいます。実環境で動作するロボットが周囲を安定して理解し、自律的に移動できるようにするための視覚認識技術の実現を目指しています。
+
+affiliations:
+  - name: 東京大学
+    url: https://www.u-tokyo.ac.jp/
+
+links:
+  - icon: hero/envelope
+    url: mailto:ando@robot.t.u-tokyo.ac.jp
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=F40bkuIAAAAJ&hl=en
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/taisei-ando/
+
+interests:
+  - ロボティクス
+  - 自己位置推定
+  - コンピュータビジョン
+  - 機械学習
+
+education:
+  - degree: 博士課程
+    institution: 東京大学大学院
+    start: 2026-04-01
+    summary: |
+      新領域創成科学研究科 人間環境学専攻。
+      指導教員: 山下 淳 教授。
+  - degree: 修士課程
+    institution: 東京大学大学院
+    start: 2024-04-01
+    end: 2026-03-31
+    summary: |
+      新領域創成科学研究科 人間環境学専攻。
+      指導教員: 山下 淳 教授。
+  - degree: 学士課程
+    institution: 東京大学
+    start: 2020-04-01
+    end: 2024-03-31
+    summary: |
+      工学部 精密工学科。
+      指導教員: 安 琪 准教授。

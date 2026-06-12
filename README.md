@@ -1,55 +1,85 @@
-# taisei-ando.github.io
+# Taisei Ando Personal Website
 
-Personal academic website for Taisei Ando, hosted with GitHub Pages.
+安藤大生の個人ページ用リポジトリです。Hugo Blox をベースにした、日英対応のアカデミックサイトです。
 
-The site is built with Jekyll and is based on the Jekyll Now theme, with custom pages and styling for an academic profile.
+- Site: <https://taisei-ando.github.io/>
+- Languages: English / Japanese
+- Main sections: About, Publications, CV, News, Projects
 
-## Site Structure
+## Stack
 
-- `index.html`: top page with profile, affiliation, contact links, and research interests
-- `publications.html`: publications page
-- `cv.html`: biography, honors, and miscellaneous CV entries
-- `_config.yml`: site-wide settings such as name, description, avatar, and footer links
-- `style.scss` and `_sass/`: site styles
-- `_layouts/` and `_includes/`: Jekyll templates and shared partials
-- `404.md`: custom 404 page
+- Hugo `0.156.0`
+- Hugo Blox
+- Node.js `22`
+- pnpm `10`
+- Go `1.21+` (Hugo Modules 用)
+- Netlify build configuration
 
 ## Local Development
 
-Install GitHub Pages' Jekyll dependencies:
+前提:
 
-```sh
-gem install github-pages
+- Hugo Extended
+- Node.js
+- pnpm
+- Go
+
+起動:
+
+```bash
+pnpm install
+pnpm dev
 ```
 
-Serve the site locally:
+ビルド:
 
-```sh
-jekyll serve
+```bash
+pnpm build
 ```
 
-Then open:
+ローカルサーバーは通常 `http://localhost:1313` で立ち上がります。
+
+## Project Structure
 
 ```text
-http://127.0.0.1:4000/
+config/_default/         Hugo / Hugo Blox の設定
+content/en/              英語コンテンツ
+content/ja/              日本語コンテンツ
+data/authors/            プロフィール情報
+assets/media/            プロフィール画像やアイコン
+layouts/                 テーマ上書き用のカスタムレイアウト
+netlify.toml             Netlify のビルド設定
 ```
 
-If Bundler is used in the future, prefer:
+## Where To Edit
 
-```sh
-bundle exec jekyll serve
-```
+主に編集する場所:
 
-## Updating Content
+- `data/authors/me.yaml`: 英語プロフィール
+- `data/authors/me-ja.yaml`: 日本語プロフィール
+- `content/en/_index.md`: 英語トップ
+- `content/ja/_index.md`: 日本語トップ
+- `content/en/publications/`, `content/ja/publications/`: 論文一覧
+- `content/en/news/`, `content/ja/news/`: お知らせ
+- `content/en/projects/`, `content/ja/projects/`: プロジェクト
+- `content/en/cv.md`, `content/ja/cv.md`: CV
+- `config/_default/menus.yaml`, `config/_default/menus.ja.yaml`: ナビゲーション
 
-- Edit profile metadata in `_config.yml`.
-- Edit the homepage content in `index.html`.
-- Edit publication entries in `publications.html`.
-- Edit CV entries in `cv.html`.
-- Update styles in `style.scss` or the partials under `_sass/`.
+## Customization Notes
 
-Changes pushed to the GitHub Pages branch are built and published automatically by GitHub Pages.
+このリポジトリは Hugo Blox の素のテンプレートではなく、以下を個別調整しています。
 
-## Credits
+- 日英 2 言語構成
+- プロフィール情報の独自更新
+- `layouts/` 配下でのブロック/パーシャル上書き
+- Netlify 用ビルド設定
 
-This site was originally based on [Jekyll Now](https://github.com/barryclark/jekyll-now).
+テンプレート更新時は、`layouts/` と `hugo-blox/` 配下の差分影響を先に確認した方が安全です。
+
+## Deployment
+
+Netlify でのビルド設定は [`netlify.toml`](/mnt/c/Users/taab7/workspace/taisei-ando.github.io/netlify.toml) にあります。公開 URL の既定値は [`config/_default/hugo.yaml`](/mnt/c/Users/taab7/workspace/taisei-ando.github.io/config/_default/hugo.yaml) で `https://taisei-ando.github.io/` に設定しています。
+
+## License
+
+サイト本文・業績情報・画像などの扱いは著作権者の意図を優先してください。コードベースのライセンスは [`LICENSE.md`](/mnt/c/Users/taab7/workspace/taisei-ando.github.io/LICENSE.md) を参照してください。
