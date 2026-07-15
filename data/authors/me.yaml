@@ -14,11 +14,15 @@ status:
   icon: ""
 role: Ph.D. Student in Robotics
 bio: |
-  I am a Ph.D. student at the University of Tokyo, conducting research in robotics. My research interests include camera-based localization, visual odometry, and SLAM, with a particular focus on robust localization methods using 360-degree cameras and deep learning. I aim to develop visual perception technologies that enable robots to reliably understand their surroundings and navigate autonomously in real-world environments.
+  I am a Ph.D. student at the University of Tokyo, working on visual environment understanding with a focus on camera-based localization. My research aims to develop visual perception systems that enable robots to reliably understand their surroundings and navigate autonomously in complex real-world environments.
 
 affiliations:
   - name: The University of Tokyo
     url: https://www.u-tokyo.ac.jp/en/
+    role: Ph.D. Student
+  - name: National Institute of Advanced Industrial Science and Technology (AIST)
+    url: https://www.aist.go.jp/index_en.html
+    role: Research Assistant
 
 links:
   - icon: hero/envelope
@@ -31,8 +35,29 @@ links:
 interests:
   - Robotics
   - Localization
+  - Spatial AI
   - Computer Vision
   - Machine Learning
+
+honors:
+  - title: Partial Repayment Exemption for Outstanding Achievement, Type 1 Graduate Scholarship
+    date: Jul. 2026
+    organization: Japan Student Services Organization (JASSO)
+  - title: Graduate School Research Encouragement Award
+    date: Feb. 2026
+    organization: Society of Automotive Engineers of Japan (JSAE)
+  - title: Excellent Presentation Award
+    date: Dec. 2025
+    organization: The 26th SICE System Integration Division Annual Conference (SI2025), The Society of Instrument and Control Engineers (SICE)
+  - title: Best Paper Award
+    date: Oct. 2024
+    organization: The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
+  - title: Fellowship
+    date: Oct. 2024 - Present
+    organization: International Graduate Program of Innovation for Intelligent World, The University of Tokyo
+  - title: Scholarship
+    date: Apr. 2022 - Mar. 2026
+    organization: Satomi Scholarship Foundation
 
 education:
   - degree: Ph.D. Student

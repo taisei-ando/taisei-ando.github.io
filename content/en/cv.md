@@ -10,62 +10,94 @@ show_date: false
 
 ## Basics
 
-**Name:** Taisei Ando  
-**Position:** Ph.D. Student in Robotics, The University of Tokyo  
-**Email:** ando [at] robot.t.u-tokyo.ac.jp
+<ul class="cv-basics-list">
+  <li><strong>Name:</strong> Taisei Ando</li>
+  <li><strong>Affiliation:</strong> Ph.D. Student in Robotics, The University of Tokyo</li>
+  <li><strong>Email:</strong> ando [at] robot.t.u-tokyo.ac.jp</li>
+</ul>
 
 ## Education
 
-**Apr. 2026 - Present**  
-**Ph.D. Student**, The University of Tokyo  
-Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences  
-Advisor: Prof. Atsushi Yamashita
-
-**Apr. 2024 - Mar. 2026**  
-**M.S.**, The University of Tokyo  
-Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences  
-Advisor: Prof. Atsushi Yamashita
-
-**Apr. 2020 - Mar. 2024**  
-**B.E.**, The University of Tokyo  
-Department of Precision Engineering, Faculty of Engineering  
-Advisor: Associate Prof. Qi An
+<div class="cv-timeline">
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">Ph.D. Student, The University of Tokyo</span><span class="cv-timeline-detail">Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences</span></p>
+    <p class="cv-timeline-date">Apr. 2026 - Present</p>
+    <p>Advisor: Prof. Atsushi Yamashita</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">M.S., The University of Tokyo</span><span class="cv-timeline-detail">Department of Human and Engineered Environmental Studies, Graduate School of Frontier Sciences</span></p>
+    <p class="cv-timeline-date">Apr. 2024 - Mar. 2026</p>
+    <p>Advisor: Prof. Atsushi Yamashita</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">B.E., The University of Tokyo</span><span class="cv-timeline-detail">Department of Precision Engineering, Faculty of Engineering</span></p>
+    <p class="cv-timeline-date">Apr. 2020 - Mar. 2024</p>
+    <p>Advisor: Associate Prof. Qi An</p>
+  </div>
+</div>
 
 ## Work
 
-**Jan. 2026 - Present**  
-**Research Assistant**, National Institute of Advanced Industrial Science and Technology (AIST)  
-Smart Mobility Research Team, Intelligent System Research Institute  
-Advisor: Dr. Kenji Koide
-
-**Apr. 2023 - May 2026**  
-**Data Analysis Intern**, D-Stats  
-Analyzed large-scale company datasets  
-Responsibilities: coding, code review, and mentoring
+<div class="cv-timeline">
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">Research Assistant, National Institute of Advanced Industrial Science and Technology (AIST)</span><span class="cv-timeline-detail">Smart Mobility Research Team, Intelligent System Research Institute</span></p>
+    <p class="cv-timeline-date">Jan. 2026 - Present</p>
+    <p>Advisor: Dr. Kenji Koide</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">Data Analysis Intern, D-Stats</span></p>
+    <p class="cv-timeline-date">Apr. 2023 - May 2026</p>
+    <p>Responsibilities: coding, code review, and mentoring</p>
+  </div>
+</div>
 
 ## Honors
 
-**Graduate School Research Encouragement Award**  
-Feb. 2026, Society of Automotive Engineers of Japan (JSAE)
+- **Partial Repayment Exemption for Outstanding Achievement, Type 1 Graduate Scholarship**  
+  Jul. 2026, Japan Student Services Organization (JASSO)
 
-**Excellent Presentation Award**  
-Dec. 2025, The 26th SICE System Integration Division Annual Conference (SI2025), The Society of Instrument and Control Engineers (SICE)
+- **Graduate School Research Encouragement Award**  
+  Feb. 2026, Society of Automotive Engineers of Japan (JSAE)
 
-**Best Paper Award**  
-Oct. 2024, The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
+- **Excellent Presentation Award**  
+  Dec. 2025, The 26th SICE System Integration Division Annual Conference (SI2025), The Society of Instrument and Control Engineers (SICE)
 
-**Fellowship**  
-Oct. 2024 - Present, International Graduate Program of Innovation for Intelligent World, The University of Tokyo
+- **Best Paper Award**  
+  Oct. 2024, The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
 
-**Scholarship**  
-Apr. 2022 - Mar. 2026, Satomi Scholarship Foundation
+- **Fellowship**  
+  Oct. 2024 - Present, International Graduate Program of Innovation for Intelligent World, The University of Tokyo
+
+- **Scholarship**  
+  Apr. 2022 - Mar. 2026, Satomi Scholarship Foundation
 
 ## Skills
 
-**Programming Languages:** Python, C++, C, CUDA  
-**Libraries and Frameworks:** PyTorch, OpenCV, ROS, Git/GitHub, Docker
+<div class="cv-skills-grid">
+<div>
+
+**Programming Languages**
+- Python
+- C++
+- C
+- CUDA
+
+</div>
+<div>
+
+**Libraries and Frameworks**
+- PyTorch
+- OpenCV
+- ROS
+- Git/GitHub
+- Docker
+
+</div>
+</div>
 
 ## Miscellaneous
 
-- Reviewer Service: IEEE Robotics and Automation Letters (IEEE RA-L)
-- Application development
+- **Reviewer Service**
+  - IEEE Robotics and Automation Letters (IEEE RA-L)
+- **Application Development**
+  - [情報 快速ドリル - 共通テスト対策](https://apps.apple.com/jp/app/情報-快速ドリル-共通テスト対策/id6769704197) (App Store)

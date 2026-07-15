@@ -14,11 +14,15 @@ status:
   icon: ""
 role: 博士課程学生
 bio: |
-  東京大学大学院の博士課程でロボティクスを研究しています。特に、カメラ画像を用いた自己位置推定や視覚オドメトリ、SLAMに関心があり、360度カメラや深層学習を活用した頑健な自己位置推定手法の研究に取り組んでいます。実環境で動作するロボットが周囲を安定して理解し、自律的に移動できるようにするための視覚認識技術の実現を目指しています。
+  東京大学大学院の博士課程で、カメラ画像を用いた自己位置推定を中心として、視覚を通じた環境理解に取り組んでいます。複雑な実環境でもロボットが周囲を安定して理解し、自律的に移動できるような視覚認識システムの実現を目指しています。
 
 affiliations:
-  - name: 東京大学
+  - name: 東京大学大学院
     url: https://www.u-tokyo.ac.jp/
+    role: 博士課程学生
+  - name: 産業技術総合研究所（AIST）
+    url: https://www.aist.go.jp/
+    role: リサーチアシスタント
 
 links:
   - icon: hero/envelope
@@ -31,8 +35,29 @@ links:
 interests:
   - ロボティクス
   - 自己位置推定
+  - Spatial AI
   - コンピュータビジョン
   - 機械学習
+
+honors:
+  - title: 大学院第一種奨学金 特に優れた業績による返還免除（半額免除）
+    date: 2026年7月
+    organization: 日本学生支援機構
+  - title: 大学院研究奨励賞
+    date: 2026年2月
+    organization: 公益社団法人 自動車技術会
+  - title: 優秀講演賞
+    date: 2025年12月
+    organization: 第26回計測自動制御学会システムインテグレーション部門講演会
+  - title: Best Paper Award
+    date: 2024年10月
+    organization: The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
+  - title: フェローシップ
+    date: 2024年10月 - 現在
+    organization: 東京大学大学院 知能社会国際卓越大学院プログラム 卓越リサーチアシスタント
+  - title: 奨学金
+    date: 2022年4月 - 2026年3月
+    organization: 公益財団法人 里見奨学会
 
 education:
   - degree: 博士課程

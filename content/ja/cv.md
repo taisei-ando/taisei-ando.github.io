@@ -10,62 +10,94 @@ show_date: false
 
 ## 基本情報
 
-**氏名:** 安藤 大生  
-**所属:** 東京大学大学院 博士課程学生  
-**Email:** ando [at] robot.t.u-tokyo.ac.jp
+<ul class="cv-basics-list">
+  <li><strong>氏名:</strong> 安藤 大生</li>
+  <li><strong>所属:</strong> 東京大学大学院 博士課程学生</li>
+  <li><strong>Email:</strong> ando [at] robot.t.u-tokyo.ac.jp</li>
+</ul>
 
 ## 学歴
 
-**2026年4月 - 現在**  
-**博士課程**, 東京大学大学院  
-新領域創成科学研究科 人間環境学専攻  
-指導教員: 山下 淳 教授
-
-**2024年4月 - 2026年3月**  
-**修士課程**, 東京大学大学院  
-新領域創成科学研究科 人間環境学専攻  
-指導教員: 山下 淳 教授
-
-**2020年4月 - 2024年3月**  
-**学士課程**, 東京大学  
-工学部 精密工学科  
-指導教員: 安 琪 准教授
+<div class="cv-timeline">
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">博士課程, 東京大学大学院</span><span class="cv-timeline-detail">新領域創成科学研究科 人間環境学専攻</span></p>
+    <p class="cv-timeline-date">2026年4月 - 現在</p>
+    <p>指導教員: 山下 淳 教授</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">修士課程, 東京大学大学院</span><span class="cv-timeline-detail">新領域創成科学研究科 人間環境学専攻</span></p>
+    <p class="cv-timeline-date">2024年4月 - 2026年3月</p>
+    <p>指導教員: 山下 淳 教授</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">学士課程, 東京大学</span><span class="cv-timeline-detail">工学部 精密工学科</span></p>
+    <p class="cv-timeline-date">2020年4月 - 2024年3月</p>
+    <p>指導教員: 安 琪 准教授</p>
+  </div>
+</div>
 
 ## 職歴
 
-**2026年1月 - 現在**  
-**リサーチアシスタント**, 産業技術総合研究所  
-インテリジェントシステム研究部門 スマートモビリティ研究チーム  
-指導者: 小出 健司 主任研究員
-
-**2023年4月 - 2026年5月**  
-**データ分析インターン**, D-Stats  
-大規模企業データの分析  
-担当業務: コーディング、コードレビュー、メンタリング
+<div class="cv-timeline">
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">リサーチアシスタント, 産業技術総合研究所</span><span class="cv-timeline-detail">インテリジェントシステム研究部門 スマートモビリティ研究チーム</span></p>
+    <p class="cv-timeline-date">2026年1月 - 現在</p>
+    <p>受入研究員: 小出 健司 博士</p>
+  </div>
+  <div class="cv-timeline-item">
+    <p class="cv-timeline-title"><span class="cv-timeline-main">データ分析インターン, D-Stats</span></p>
+    <p class="cv-timeline-date">2023年4月 - 2026年5月</p>
+    <p>担当業務: コーディング、コードレビュー、メンタリング</p>
+  </div>
+</div>
 
 ## 受賞・奨学金
 
-**大学院研究奨励賞**  
-2026年2月, 公益社団法人 自動車技術会
+- **大学院第一種奨学金 特に優れた業績による返還免除（半額免除）**  
+  2026年7月, 日本学生支援機構
 
-**優秀講演賞**  
-2025年12月, 第26回計測自動制御学会システムインテグレーション部門講演会
+- **大学院研究奨励賞**  
+  2026年2月, 公益社団法人 自動車技術会
 
-**Best Paper Award**  
-2024年10月, The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
+- **優秀講演賞**  
+  2025年12月, 第26回計測自動制御学会システムインテグレーション部門講演会
 
-**フェローシップ**  
-2024年10月 - 現在, 東京大学 国際卓越大学院教育プログラム Intelligent World のためのイノベーション
+- **Best Paper Award**  
+  2024年10月, The 24th International Conference on Control, Automation and Systems (ICCAS 2024)
 
-**奨学金**  
-2022年4月 - 2026年3月, 公益財団法人 里見奨学会
+- **フェローシップ**  
+  2024年10月 - 現在, 東京大学大学院 知能社会国際卓越大学院プログラム 卓越リサーチアシスタント
+
+- **奨学金**  
+  2022年4月 - 2026年3月, 公益財団法人 里見奨学会
 
 ## スキル
 
-**プログラミング言語:** Python, C++, C, CUDA  
-**ライブラリ・フレームワーク:** PyTorch, OpenCV, ROS, Git/GitHub, Docker
+<div class="cv-skills-grid">
+<div>
+
+**プログラミング言語**
+- Python
+- C++
+- C
+- CUDA
+
+</div>
+<div>
+
+**ライブラリ・フレームワーク**
+- PyTorch
+- OpenCV
+- ROS
+- Git/GitHub
+- Docker
+
+</div>
+</div>
 
 ## その他
 
-- 査読: IEEE Robotics and Automation Letters (IEEE RA-L)
-- アプリケーション開発
+- **査読**
+  - IEEE Robotics and Automation Letters (IEEE RA-L)
+- **アプリケーション開発**
+  - [情報 快速ドリル - 共通テスト対策](https://apps.apple.com/jp/app/情報-快速ドリル-共通テスト対策/id6769704197)（App Store）
